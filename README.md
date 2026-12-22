@@ -63,7 +63,8 @@ Payment timing is unobserved, so behavior and payment order cannot be establishe
 ## Repository structure
 
 ```
-notebooks/   Analysis notebook (preprocessing, hypothesis tests, modeling, segmentation)
+notebooks/01_trial_conversion_analysis.ipynb   My part: preprocessing, H1 test, model validation, segmentation
+notebooks/team_full_notebook.ipynb             Full team notebook (all hypotheses and models)
 reports/     Segment report slides
 images/      Key charts
 ```
