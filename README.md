@@ -36,7 +36,7 @@ After the team combined H1–H5 into machine learning models, I validated the se
 | Segment | Definition | Conversion rate |
 |---|---|---|
 | S1 Early single-visit | 1 visit record, first visit D+0–1 | 28.69% (lowest; 35.16% of all non-payers) |
-| S2 Late single-visit | 1 visit record, first visit D+2–3 | — |
+| S2 Late single-visit | 1 visit record, first visit D+2–3 | 39.78% |
 | S3 Short-stay repeat | 2+ visit records, daily stay at/below median | 54.42% (highest) |
 | S4 Long-stay repeat | 2+ visit records, daily stay above median | 37.47% (largest group) |
 
@@ -65,8 +65,7 @@ Payment timing is unobserved, so behavior and payment order cannot be establishe
 ```
 notebooks/01_trial_conversion_analysis.ipynb   My part: preprocessing, H1 test, model validation, segmentation
 notebooks/team_full_notebook.ipynb             Full team notebook (all hypotheses and models)
-reports/     Segment report slides
-images/      Key charts
+requirements.txt
 ```
 
 ## Tools
